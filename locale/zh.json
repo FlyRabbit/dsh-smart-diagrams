@@ -1,1 +1,1 @@
-{"meta":{"title":"智能工程绘图","description":"让助手在新回答中优先使用 Beautiful Mermaid 流程图和 SVG 工程图。试试“画出磁场定位流程”。通过本地 Node.js 生成 PNG 预览和 SVG 文件，需要可写工作区；不转换历史消息。"}}
+{"meta":{"title":"智能工程绘图","description":"试试“画出信号采集流程”。助手优先用 Beautiful Mermaid 和 SVG 绘图，生成 PNG 预览和 SVG。需要 Node.js、PowerShell 和可写工作区。仅影响新回答；请先禁用旧包 @local/smart-diagrams。","detail":"docs/DETAIL.zh.md"}}

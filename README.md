@@ -4,14 +4,30 @@ DeepSeek Harness 的非官方本地插件。为助手注册 `smart-diagrams` 技
 
 ![信号处理流程](examples/preview.png)
 
-## 安装
+## 插件市场安装 · v1.1.0
 
-已测试环境：Windows、PowerShell、Node.js 24、DeepSeek Harness Desktop 0.3.0-rc.4。需要可写工作区和本地 Node.js，中文示例使用 Microsoft YaHei 字体。
+这是社区自定义索引，并非官方默认收录。若已安装 `@local/smart-diagrams`，请先禁用旧版，避免同名技能冲突。新版使用 `@flyrabbit/dsh-smart-diagrams`。
+
+1. 启用「自定义插件索引」，打开「插件 → 发现 → 管理索引源」，添加以下地址：
+
+   ```text
+   https://raw.githubusercontent.com/FlyRabbit/dsh-smart-diagrams/main/index.json
+   ```
+
+2. 搜索「智能工程绘图」，核对作者 FlyRabbit，安装并启用。需要 Git 和网络以下载固定提交及依赖；不需要手动执行 npm 命令。
+3. 在新对话中输入「画出信号处理流程」。如果索引未刷新，手动刷新或等待缓存更新。
+
+**English:** Enable Custom plugin indexes, add the URL above in Plugins → Discover, then search for “Smart engineering diagrams” and install it. Disable the previous local version first. Requires Git, local Node.js, PowerShell and a writable workspace. Try “Draw a signal processing flowchart.”
+
+## 本地安装（备选）
+
+目标环境：Windows、PowerShell、Node.js 24、DeepSeek Harness Desktop 0.3.0-rc.4。需要可写工作区，中文示例使用 Microsoft YaHei 字体。
 
 1. 克隆或下载此仓库并解压到固定目录，在仓库根目录运行：
 
    ```powershell
-   npm ci --prefix renderer --ignore-scripts
+   npm ci --ignore-scripts
+   npm test
    ```
 
 2. 在 DeepSeek Harness 的「插件 → 添加插件」中选择本地目录，指向本仓库根目录，而不是 `renderer`。确认启用「智能工程绘图」。本地安装会链接目录，安装后不要删除或移动它。

@@ -18,16 +18,30 @@ jobs:
       - run: npm test
       - run: npm pack --dry-run
   release:
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    if: github.event_name == 'push'
     needs: test
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Publish verified tag
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          test "$GITHUB_REF_NAME" = "v$(node -p 'require("./package.json").version')"
-          gh release create "$GITHUB_REF_NAME" --verify-tag --title "$GITHUB_REF_NAME" --notes-file CHANGELOG.md
+          set -euo pipefail
+          tag="v$(node -p 'require("./package.json").version')"
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            test "$GITHUB_REF_NAME" = "$tag"
+          else
+            test -f index.json || exit 0
+            git show-ref --verify --quiet "refs/tags/$tag" || exit 0
+            commit=$(node -p 'require("./index.json").plugins[0].versions[0].source.commit')
+            test "$(git rev-parse "$tag^{commit}")" = "$commit"
+            git merge-base --is-ancestor "$commit" HEAD
+          fi
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --verify-tag --title "$tag" --notes-file CHANGELOG.md
+          fi

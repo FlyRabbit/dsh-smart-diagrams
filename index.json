@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "title": {
+    "en": "FlyRabbit plugins",
+    "zh": "FlyRabbit 插件源"
+  },
+  "plugins": [
+    {
+      "name": "@flyrabbit/dsh-smart-diagrams",
+      "author": "FlyRabbit",
+      "title": {
+        "en": "Smart engineering diagrams",
+        "zh": "智能工程绘图"
+      },
+      "description": {
+        "en": "Ask for a signal processing flowchart. The assistant prefers Beautiful Mermaid and SVG for PNG previews and SVG files. Requires Node.js, PowerShell and a writable workspace. New replies only. Disable @local/smart-diagrams first.",
+        "zh": "试试“画出信号采集流程”。助手优先用 Beautiful Mermaid 和 SVG 绘图，生成 PNG 预览和 SVG。需要 Node.js、PowerShell 和可写工作区。仅影响新回答；请先禁用旧包 @local/smart-diagrams。"
+      },
+      "keywords": [
+        "deepseek-harness",
+        "mermaid",
+        "svg",
+        "flowchart",
+        "流程图",
+        "工程绘图"
+      ],
+      "homepage": "https://github.com/FlyRabbit/dsh-smart-diagrams#readme",
+      "repository": {
+        "url": "https://github.com/FlyRabbit/dsh-smart-diagrams"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNMTggMTJ2Nk0xMSAyM3YtM3EwLTIgMi0yaDEwcTIgMCAyIDJ2MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDc3NWRhIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDxyZWN0IHg9IjEyIiB5PSI2IiB3aWR0aD0iMTIiIGhlaWdodD0iOCIgcng9IjIuMiIgZmlsbD0iIzRkNmJmZSIvPgogIDxyZWN0IHg9IjYiIHk9IjIyIiB3aWR0aD0iMTAiIGhlaWdodD0iNyIgcng9IjIiIGZpbGw9IiM0Mjg3ZGYiLz4KICA8cmVjdCB4PSIyMCIgeT0iMjIiIHdpZHRoPSIxMCIgaGVpZ2h0PSI3IiByeD0iMiIgZmlsbD0iIzE3YTQ4ZCIvPgo8L3N2Zz4K",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1798010333,
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/FlyRabbit/dsh-smart-diagrams",
+            "commit": "1da68f9b9818b85ad4492c76635c435ff74fae7b"
+          }
+        }
+      ]
+    }
+  ]
+}

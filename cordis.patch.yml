@@ -1,0 +1,4 @@
+- insert:
+    - id: local-smart-diagrams
+      name: '@local/smart-diagrams'
+      config: {}

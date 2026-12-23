@@ -1,0 +1,1 @@
+{"meta":{"title":"Smart engineering diagrams","description":"Ask for a flowchart or engineering diagram. The assistant prefers Beautiful Mermaid and SVG, using local Node.js in a writable workspace for PNG previews and SVG files. Does not convert past messages."}}

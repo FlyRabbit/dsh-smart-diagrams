@@ -31,6 +31,18 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cGF0aCBkPSJNMTggMTJ2Nk0xMSAyM3YtM3EwLTIgMi0yaDEwcTIgMCAyIDJ2MyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNDc3NWRhIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDxyZWN0IHg9IjEyIiB5PSI2IiB3aWR0aD0iMTIiIGhlaWdodD0iOCIgcng9IjIuMiIgZmlsbD0iIzRkNmJmZSIvPgogIDxyZWN0IHg9IjYiIHk9IjIyIiB3aWR0aD0iMTAiIGhlaWdodD0iNyIgcng9IjIiIGZpbGw9IiM0Mjg3ZGYiLz4KICA8cmVjdCB4PSIyMCIgeT0iMjIiIHdpZHRoPSIxMCIgaGVpZ2h0PSI3IiByeD0iMiIgZmlsbD0iIzE3YTQ4ZCIvPgo8L3N2Zz4K",
       "versions": [
         {
+          "version": "1.1.1",
+          "publishTimestamp": 1798633465,
+          "engines": {
+            "dsh": "^0.3.0-rc.4 || ^0.4.0-rc.2"
+          },
+          "source": {
+            "type": "git",
+            "url": "https://github.com/FlyRabbit/dsh-smart-diagrams",
+            "commit": "b3ca18f646bd9dee48060446b8b46d837859cdb0"
+          }
+        },
+        {
           "version": "1.1.0",
           "publishTimestamp": 1798010333,
           "engines": {

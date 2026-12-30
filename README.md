@@ -4,7 +4,9 @@ DeepSeek Harness 的非官方本地插件。为助手注册 `smart-diagrams` 技
 
 ![信号处理流程](examples/preview.png)
 
-## 插件市场安装 · v1.1.0
+## 插件市场安装 · v1.1.1
+
+> 如果升级到 DSH 0.4.0-rc.2 后插件提示版本不兼容，请刷新插件索引并将插件更新到 1.1.1。
 
 这是社区自定义索引，并非官方默认收录。若已安装 `@local/smart-diagrams`，请先禁用旧版，避免同名技能冲突。新版使用 `@flyrabbit/dsh-smart-diagrams`。
 
@@ -21,7 +23,7 @@ DeepSeek Harness 的非官方本地插件。为助手注册 `smart-diagrams` 技
 
 ## 本地安装（备选）
 
-目标环境：Windows、PowerShell、Node.js 24、DeepSeek Harness Desktop 0.3.0-rc.4。需要可写工作区，中文示例使用 Microsoft YaHei 字体。
+目标环境：Windows、PowerShell、Node.js 24、DeepSeek Harness Desktop（`^0.3.0-rc.4 || ^0.4.0-rc.2`）。需要可写工作区，中文示例使用 Microsoft YaHei 字体。
 
 1. 克隆或下载此仓库并解压到固定目录，在仓库根目录运行：
 
